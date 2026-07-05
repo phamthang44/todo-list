@@ -1,0 +1,21 @@
+spring:
+  application:
+    name: todolist
+
+  datasource:
+    url: jdbc:postgresql://localhost:5432/todolist
+    username: todolist
+    password: todolist
+
+  jpa:
+    hibernate:
+      # init.sql owns the schema; update only reconciles drift during development
+      ddl-auto: update
+    open-in-view: false
+    properties:
+      hibernate:
+        format_sql: true
+
+logging:
+  level:
+    org.hibernate.SQL: debug
